@@ -1,0 +1,48 @@
+# Bytecode и кэш Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+*.manifest
+*.spec
+
+# Виртуальное окружение
+venv/
+.venv/
+env/
+.env/
+
+# IDE и редакторы
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Системные файлы ОС
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Тесты и отчёты
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+
+# Логи и временные файлы
+*.log
+*.tmp
+*.temp
+.cache/
+
+# Локальные настройки (если появятся)
+.env.local
+*.local
